@@ -1,4 +1,8 @@
-Two solution for animation system
+`If you can animate walk well, you can animate well.`  
+`Animation, it’s all about timing and spacing.`
+
+# Two solution for animation system
+
 If we decide to make a 2D game, the animation system get 2 different solution
 ## Key frame
 1. Prepare a png file contain every key frame.(Combined by each frame of Photoshop frame animation)
