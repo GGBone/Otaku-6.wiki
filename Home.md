@@ -13,4 +13,5 @@ Put your thoughts about game deign and Game play here, for brain storm.
 - [Animation Research](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
 # Documents based on thoughts #1
 ## System Design
+## Break Down
 ## Research
