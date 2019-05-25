@@ -4,7 +4,7 @@ This is a demo project for Game-jam.
 
 **-Thoughts Collection**  
 Go to [Thoughts Collection](https://github.com/GGBone/Otaku-6/wiki/Thoughts-Collection#put-your-thoughts-here) for detail.   
-Put your thoughts about game deign and Game play here, for brain storm.
+Put your thoughts about game design and game play here, for brain storm.
 - #1: Scrolling shooter game with more strategy and action.
 
 **-Useful Link**  
