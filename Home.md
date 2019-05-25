@@ -6,7 +6,7 @@ This is a demo project for Game-jam.
 Put your thoughts about game deign and Game play here, for brain storm.
 - #1: Scrolling shooter game with more strategy and action.
 # General research
-- [2D Animation Research](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
+- [Animation Research](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
 # Documents based on #1
 ## System Design
 ## Research
