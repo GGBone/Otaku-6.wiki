@@ -7,8 +7,8 @@ Official learning site
 Official blog for 2D animation package, video tutorial.
 
 # Youtube
-- [How to make pixel art](https://www.youtube.com/watch?v=qzvYu48kw5Q) 
+- [How to make pixel art](https://www.youtube.com/watch?v=qzvYu48kw5Q)   
 Draw pixel art with photoshop
-- [How to generate key frame animation resource for unity](https://www.youtube.com/watch?v=2o5HerzDohU&t=175s)
+- [How to generate key frame animation resource for unity](https://www.youtube.com/watch?v=2o5HerzDohU&t=175s)  
 Generate key frame animation resource and how to import it into Unity.
-- [Collision detect](https://www.youtube.com/watch?v=XYzA_kPWyJ8&t=21s)
+- [Collision detect](https://www.youtube.com/watch?v=XYzA_kPWyJ8&t=21s)  
