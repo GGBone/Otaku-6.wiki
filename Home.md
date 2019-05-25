@@ -6,4 +6,4 @@ This is a demo project for Gamejam
 Put your thoughts about game deign and Game play here, for brain storm.
 # System Design
 # Reserch
-- [Animation](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
+- [Animation Research](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
