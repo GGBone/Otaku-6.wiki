@@ -13,7 +13,8 @@ Put your thoughts about game design and game play here, for brain storm.
 - [Animation Research](https://github.com/GGBone/Otaku-6/wiki/Animation-Research)
 # Documents based on thoughts #1
 ## Game Design
-## System Design
 You can check the documentation at <git>/Documentation/Design.doc
+## System Design
+
 ## Break Down
 ## Research
